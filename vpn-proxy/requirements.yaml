@@ -1,0 +1,17 @@
+packages:
+  "framer-motion": "For sleek cyberpunk loading animations and UI transitions"
+  "clsx": "For conditional class name merging"
+  "tailwind-merge": "For reliable tailwind class overriding"
+  "lucide-react": "For UI icons"
+
+images:
+  - path: "artifacts/vpn-proxy/public/images/cyberpunk-grid.png"
+    description: "A dark cyberpunk digital grid background, subtle glowing cyan and magenta intersection points, very deep almost black background, tech UI feel"
+    aspect_ratio: "16:9"
+  - path: "artifacts/vpn-proxy/public/images/hacker-mascot.png"
+    description: "A sleek minimalist vector icon of a hooded cyberpunk hacker or glowing neon terminal, monochromatic cyan with magenta accents on black background"
+    aspect_ratio: "1:1"
+
+notes:
+  - The frontend relies on injecting a script into the proxied HTML (via srcdoc) to intercept link clicks and route them back through the proxy instead of breaking out of the iframe.
+  - useProxyFetch is used with `enabled: !!url` to prevent fetching empty URLs on load.
